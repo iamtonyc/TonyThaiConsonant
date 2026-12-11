@@ -84,17 +84,17 @@ export function ConsonantMap({
           <div className="flex flex-wrap items-center gap-x-4 gap-y-1.5 text-xs text-slate-600">
             <span className="inline-flex items-center gap-1.5 whitespace-nowrap">
               <span className="w-3 h-3 rounded-xs bg-[#DCFCE7] border border-[#86EFAC] inline-block" aria-hidden="true" />
-              <span>Low · Pale Green</span>
+              <span>Low</span>
             </span>
             <span aria-hidden="true" className="text-slate-300 hidden sm:inline">/</span>
             <span className="inline-flex items-center gap-1.5 whitespace-nowrap">
               <span className="w-3 h-3 rounded-xs bg-[#FEE2E2] border border-[#FCA5A5] inline-block" aria-hidden="true" />
-              <span>Mid · Pale Red</span>
+              <span>Mid</span>
             </span>
             <span aria-hidden="true" className="text-slate-300 hidden sm:inline">/</span>
             <span className="inline-flex items-center gap-1.5 whitespace-nowrap">
               <span className="w-3 h-3 rounded-xs bg-[#DBEAFE] border border-[#93C5FD] inline-block" aria-hidden="true" />
-              <span>High · Pale Blue</span>
+              <span>High</span>
             </span>
           </div>
         </div>

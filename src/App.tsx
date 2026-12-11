@@ -1,6 +1,8 @@
 import { useEffect, useState } from 'react';
 import { ConsonantInspector } from './components/ConsonantInspector';
 import { ConsonantMap } from './components/ConsonantMap';
+import { OfflineIndicator } from './components/OfflineIndicator';
+import { PWAInstallButton } from './components/PWAInstallButton';
 import { ReferenceModal } from './components/ReferenceModal';
 import { fetchThaiConsonants, type ThaiConsonantEntry } from './data/thaiConsonants';
 
@@ -57,14 +59,15 @@ export default function App() {
             Thai Consonant
           </h1>
 
-          <div className="flex items-center gap-3 shrink-0">
+          <div className="flex items-center gap-6 shrink-0">
             <button
               type="button"
               onClick={() => setIsReferenceOpen(true)}
-              className="px-4 py-2 text-xs font-medium text-slate-700 bg-slate-100 hover:bg-slate-200 rounded-lg transition-colors whitespace-nowrap shrink-0 cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-slate-900"
+              className="text-sm font-medium text-slate-600 hover:text-slate-900 hover:underline underline-offset-4 transition-colors whitespace-nowrap shrink-0 cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-slate-900"
             >
               Order Chart
             </button>
+            <PWAInstallButton />
           </div>
         </div>
       </header>
@@ -104,6 +107,7 @@ export default function App() {
         isOpen={isReferenceOpen}
         onClose={() => setIsReferenceOpen(false)}
       />
+      <OfflineIndicator />
     </div>
   );
 }

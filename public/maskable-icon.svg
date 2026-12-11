@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <!-- Full-bleed solid background for Android adaptive/maskable clipping -->
+  <rect width="512" height="512" fill="#0F172A" />
+  <!-- Artwork safely scaled inside central 72% safe zone -->
+  <g transform="translate(72, 72) scale(0.72)">
+    <rect x="116" y="388" width="84" height="24" rx="12" fill="#86EFAC" />
+    <rect x="214" y="388" width="84" height="24" rx="12" fill="#FCA5A5" />
+    <rect x="312" y="388" width="84" height="24" rx="12" fill="#93C5FD" />
+    <path
+      d="M174 336V192c0-26 14-44 36-52l-18-16c-6-5-6-15 0-21 15-15 39-22 68-22 58 0 98 37 98 95v160c0 12-10 22-22 22s-22-10-22-22V176c0-34-21-54-54-54-16 0-28 4-36 10l18 15c7 6 9 16 4 24-12 18-28 24-28 40v125c0 12-10 22-22 22s-22-10-22-22z"
+      fill="#F8FAFC"
+    />
+  </g>
+</svg>

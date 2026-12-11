@@ -23,20 +23,6 @@ function getSwatchStyle(consonantClass: ConsonantClass): string {
   }
 }
 
-function getClassColorDescriptor(consonantClass: ConsonantClass): string {
-  switch (consonantClass) {
-    case 'Low':
-      return 'Pale Green';
-    case 'Mid':
-      return 'Pale Red';
-    case 'High':
-      return 'Pale Blue';
-    case 'Unlisted':
-    default:
-      return 'Not in CSV';
-  }
-}
-
 function buildGoogleTtsUrl(text: string): string {
   const params = new URLSearchParams({
     ie: 'UTF-8',
@@ -235,9 +221,6 @@ export function ConsonantInspector({ selected, onStep }: ConsonantInspectorProps
                   <span className="text-sm sm:text-base font-semibold text-slate-900">
                     {selected.inCsv ? selected.consonantClass : 'Unlisted'}
                   </span>
-                  <span className="text-xs text-slate-500">
-                    ({getClassColorDescriptor(selected.consonantClass)})
-                  </span>
                 </div>
               </div>
 
@@ -258,8 +241,7 @@ export function ConsonantInspector({ selected, onStep }: ConsonantInspectorProps
               </div>
 
               {/* Listen (Google TTS) */}
-              <div className="col-span-2 sm:col-span-1 rounded-xl border border-slate-200 bg-slate-50/70 px-3 py-2.5 sm:px-4 sm:py-3 flex flex-col justify-between">
-                <div className="text-xs font-medium text-slate-500 mb-1">Link</div>
+              <div className="col-span-2 sm:col-span-1 rounded-xl border border-slate-200 bg-slate-50/70 px-3 py-2.5 sm:px-4 sm:py-3 flex items-center justify-center sm:justify-start">
                 <button
                   type="button"
                   onClick={handleListen}
